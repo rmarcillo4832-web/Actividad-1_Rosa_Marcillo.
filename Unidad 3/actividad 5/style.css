@@ -1,0 +1,303 @@
+  ACTIVIDAD 5 - UI KIT
+   SISTEMA DE RESCATE Y ADOPCION ANIMAL
+/* 1. VARIABLES DEL DESIGN SYSTEM */
+
+:root {
+    --color-primary: #287D61;
+    --color-secondary: #E7EEF0;
+    --color-success: #278653;
+    --color-danger: #C83F45;
+    --color-warning: #E5A32D;
+
+    --color-text: #263B43;
+    --color-background: #F5F8F7;
+    --color-white: #FFFFFF;
+
+    --font-base: Arial, sans-serif;
+
+    --radius: 10px;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+
+/* 2. CONFIGURACION GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-base);
+    color: var(--color-text);
+    background-color: var(--color-background);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* 3. ENCABEZADO */
+
+.header {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 30px 0;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.header p {
+    margin-bottom: 0;
+}
+
+
+/* 4. PRESENTACION */
+
+.intro {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.intro h2 {
+    color: var(--color-primary);
+    font-size: 27px;
+}
+
+
+/* 5. SECCIONES */
+
+.section {
+    background-color: var(--color-white);
+    padding: 28px;
+    margin: 25px 0;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.section h2 {
+    color: var(--color-primary);
+    margin-top: 0;
+}
+
+.component-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+
+/* 6. BOTONES */
+
+.btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: #1C5D47;
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+}
+
+.btn-secondary:hover {
+    background-color: #D1DEE1;
+}
+
+.btn-danger {
+    background-color: var(--color-danger);
+    color: var(--color-white);
+}
+
+.btn-danger:hover {
+    background-color: #982E34;
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--color-warning);
+    outline-offset: 3px;
+}
+
+
+/* 7. FORMULARIOS */
+
+.form {
+    max-width: 550px;
+    margin-top: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #B8C7C9;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: var(--color-white);
+    color: var(--color-text);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(40, 125, 97, 0.18);
+}
+
+
+/* 8. TARJETAS DE ANIMALES */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.card {
+    background-color: var(--color-white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.card-image {
+    background-color: #E7F1EC;
+    min-height: 140px;
+    display: grid;
+    place-items: center;
+    font-size: 65px;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    margin-top: 0;
+    color: var(--color-primary);
+    font-size: 21px;
+}
+
+.card-content p {
+    margin: 8px 0;
+}
+
+
+/* 9. ALERTAS Y BADGES */
+
+.badge {
+    display: inline-block;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.badge-danger {
+    background-color: #FCE4E5;
+    color: #A52F35;
+}
+
+.badge-warning {
+    background-color: #FFF1D2;
+    color: #805500;
+}
+
+.badge-success {
+    background-color: #DDF3E5;
+    color: #216B43;
+}
+
+
+/* 10. PIE DE PAGINA */
+
+.footer {
+    background-color: var(--color-text);
+    color: var(--color-white);
+    padding: 25px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+
+/* 11. DISEÑO ADAPTABLE */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .section {
+        padding: 18px;
+    }
+
+    .component-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .intro h2 {
+        font-size: 22px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
