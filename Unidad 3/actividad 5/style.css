@@ -1,7 +1,4 @@
-  ACTIVIDAD 5 - UI KIT
-   SISTEMA DE RESCATE Y ADOPCION ANIMAL
 /* 1. VARIABLES DEL DESIGN SYSTEM */
-
 :root {
     --color-primary: #287D61;
     --color-secondary: #E7EEF0;
@@ -20,7 +17,7 @@
 }
 
 
-/* 2. CONFIGURACION GENERAL */
+/* 2. CONFIGURACIÓN GENERAL */
 
 * {
     box-sizing: border-box;
@@ -64,7 +61,7 @@ body {
 }
 
 
-/* 4. PRESENTACION */
+/* 4. PRESENTACIÓN */
 
 .intro {
     text-align: center;
@@ -254,7 +251,7 @@ body {
 }
 
 
-/* 10. PIE DE PAGINA */
+/* 10. PIE DE PÁGINA */
 
 .footer {
     background-color: var(--color-text);
