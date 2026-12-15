@@ -1,0 +1,819 @@
+/*SISTEMA DE CONTROL DE RESCATE Y ADOPCION
+   ACTIVIDAD 6 - DISEÑO RESPONSIVE */
+
+/* 1. VARIABLES DEL DISEÑO */
+:root {
+    --color-primary: #287D61;
+    --color-primary-dark: #1D604A;
+    --color-secondary: #E7EEF0;
+    --color-success: #278653;
+    --color-danger: #C83F45;
+    --color-warning: #E5A32D;
+    --color-info: #3985B8;
+    --color-text: #263B43;
+    --color-background: #F5F8F7;
+    --color-white: #FFFFFF;
+
+    --radius: 14px;
+    --shadow: 0 5px 20px rgba(38, 59, 67, 0.08);
+}
+
+/* 2. CONFIGURACION GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-text);
+    background: var(--color-background);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 3. ENCABEZADO Y NAVEGACION */
+.header {
+    background: var(--color-white);
+    box-shadow: var(--shadow);
+    position: relative;
+    z-index: 10;
+}
+
+.header-content {
+    min-height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--color-primary);
+    font-size: 23px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav a {
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav a:hover,
+.nav a.active {
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+
+/* 4. SECCION PRINCIPAL DE INICIO */
+.hero {
+    background: linear-gradient(120deg, #E5F2EC, #F5F8F7);
+    padding: 65px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero-text h1 {
+    color: var(--color-primary-dark);
+    font-size: clamp(32px, 4vw, 49px);
+    line-height: 1.15;
+    margin: 18px 0;
+}
+
+.hero-text p {
+    max-width: 560px;
+    color: #56666A;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-tag,
+.section-tag {
+    display: inline-block;
+    color: var(--color-primary);
+    background: #DCEEE5;
+    padding: 7px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* 5. BOTONES */
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: var(--color-white);
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-secondary:hover,
+.btn-outline:hover {
+    background: var(--color-secondary);
+}
+
+.btn-light {
+    background: var(--color-white);
+    color: var(--color-primary);
+}
+
+.btn-light:hover {
+    background: var(--color-secondary);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--color-text);
+    border-color: #CDD8D5;
+}
+
+/* 6. SECCION DE INFORMACION */
+.about-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+.section-heading h2 {
+    color: var(--color-primary-dark);
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #647477;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background: var(--color-white);
+    padding: 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border-bottom: 4px solid var(--color-primary);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.feature-card h3 {
+    color: var(--color-primary-dark);
+    margin-bottom: 8px;
+}
+
+.feature-card p {
+    color: #68777A;
+    font-size: 14px;
+}
+
+/* 7. LLAMADO A LA ACCION */
+.help-section {
+    background: var(--color-primary);
+    padding: 40px 0;
+    color: var(--color-white);
+}
+
+.help-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.help-content h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.help-content p {
+    max-width: 650px;
+    color: #E7F2ED;
+}
+
+/* 8. TITULOS DE PAGINAS */
+.page-section {
+    padding-top: 45px;
+    padding-bottom: 60px;
+}
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.page-heading h1 {
+    font-size: 34px;
+    color: var(--color-primary-dark);
+    margin: 10px 0;
+}
+
+.page-heading p {
+    color: #68777A;
+    max-width: 700px;
+}
+
+/* 9. TARJETAS DEL DASHBOARD */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: var(--color-white);
+    padding: 22px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border-left: 4px solid var(--color-primary);
+}
+
+.stat-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    background: #E2F1E9;
+    border-radius: 13px;
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+.stat-label {
+    color: #68777A;
+    font-size: 13px;
+}
+
+.stat-card h2 {
+    font-size: 28px;
+    color: var(--color-primary-dark);
+    line-height: 1.3;
+}
+
+.stat-card span {
+    font-size: 12px;
+    color: #778487;
+}
+
+/* 10. PANELES Y CONTENEDORES */
+.panel {
+    background: var(--color-white);
+    padding: 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.panel-heading h2 {
+    color: var(--color-primary-dark);
+    font-size: 22px;
+}
+
+.panel-heading p {
+    color: #778487;
+    font-size: 14px;
+}
+
+/* 11. ACCIONES DEL DASHBOARD */
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.action-card {
+    padding: 24px;
+    border: 1px solid #E1EAE6;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.action-card:hover {
+    border-color: var(--color-primary);
+    background: #F5FAF7;
+    transform: translateY(-3px);
+}
+
+.action-icon {
+    font-size: 30px;
+}
+
+.action-card h3 {
+    color: var(--color-primary-dark);
+    margin: 10px 0;
+}
+
+.action-card p {
+    color: #68777A;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.action-link {
+    color: var(--color-primary);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.dashboard-note,
+.table-note,
+.form-note {
+    color: #68777A;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.dashboard-note {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background: #EAF3EE;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* 12. FORMULARIO DE REPORTES */
+.report-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.report-info {
+    background: linear-gradient(145deg, #287D61, #1D604A);
+    color: var(--color-white);
+    padding: 30px;
+    border-radius: var(--radius);
+}
+
+.report-info-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.report-info h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.report-info p {
+    color: #E2F0E9;
+}
+
+.info-item {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 22px;
+}
+
+.info-item span {
+    font-size: 23px;
+}
+
+.report-panel {
+    min-width: 0;
+}
+
+.form-icon {
+    font-size: 28px;
+}
+
+.report-form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label,
+.form-group legend {
+    font-weight: bold;
+    font-size: 14px;
+    color: var(--color-text);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #CDD8D5;
+    border-radius: 8px;
+    background: #FAFCFB;
+    color: var(--color-text);
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(40, 125, 97, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.urgency-group {
+    border: none;
+}
+
+.urgency-option {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    margin: 7px 15px 0 0;
+    cursor: pointer;
+}
+
+.urgency-option input {
+    width: auto;
+}
+
+.urgency-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.urgency-high {
+    background: var(--color-danger);
+}
+
+.urgency-medium {
+    background: var(--color-warning);
+}
+
+.urgency-low {
+    background: var(--color-success);
+}
+
+.form-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* 13. RESUMEN DE RESCATES */
+.rescue-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: var(--color-white);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.summary-icon {
+    font-size: 30px;
+}
+
+.summary-card strong,
+.summary-card div span {
+    display: block;
+}
+
+.summary-card strong {
+    color: var(--color-primary-dark);
+    font-size: 25px;
+}
+
+.summary-card div span {
+    color: #68777A;
+    font-size: 13px;
+}
+
+/* 14. TABLA DE RESCATES */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.rescue-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.rescue-table th {
+    background: #EAF3EE;
+    color: var(--color-primary-dark);
+    padding: 15px;
+    font-size: 13px;
+}
+
+.rescue-table td {
+    padding: 16px 15px;
+    border-bottom: 1px solid #E8EFEB;
+    font-size: 14px;
+}
+
+.rescue-table tbody tr:hover {
+    background: #F6FAF8;
+}
+
+/* 15. ETIQUETAS DE ESTADO */
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.status-danger {
+    background: #FBE5E6;
+    color: #A72E35;
+}
+
+.status-warning {
+    background: #FFF1D7;
+    color: #95620B;
+}
+
+.status-success {
+    background: #DFF2E5;
+    color: #237342;
+}
+
+.status-info {
+    background: #E1EFF9;
+    color: #286B99;
+}
+
+/* 16. PIE DE PAGINA */
+.footer {
+    background: #203C34;
+    color: var(--color-white);
+    text-align: center;
+    padding: 23px 0;
+    font-size: 13px;
+}
+
+/*  17. MEDIA QUERIES - TABLETAS */
+@media screen and (max-width: 900px) {
+
+    .header-content {
+        flex-direction: column;
+        justify-content: center;
+        padding: 17px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .report-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*18. MEDIA QUERIES - CELULARES */
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .header-content {
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav {
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .nav a {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 33px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .about-section {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .help-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .help-content h2 {
+        font-size: 23px;
+    }
+
+    .page-section {
+        padding-top: 30px;
+        padding-bottom: 40px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    .action-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        padding: 19px;
+    }
+
+    .panel-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .rescue-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .report-info {
+        padding: 23px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons .btn {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 20px 10px;
+    }
+}

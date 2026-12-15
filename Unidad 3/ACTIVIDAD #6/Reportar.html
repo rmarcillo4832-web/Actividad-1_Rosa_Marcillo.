@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar | Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">🐾 Rescate Animal</a>
+
+            <nav class="nav">
+                <a href="index.html">Inicio</a>
+                <a href="Dashboard.html">Dashboard</a>
+                <a href="Reportar.html" class="active">Reportar</a>
+                <a href="Rescates.html">Rescates</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-section">
+
+        <div class="page-heading">
+            <span class="section-tag">Ayúdanos a protegerlos</span>
+            <h1>Reportar un animal</h1>
+            <p>
+                Registra la información del animal que necesita ayuda
+                para facilitar su atención y seguimiento.
+            </p>
+        </div>
+
+        <section class="report-layout">
+
+            <div class="report-info">
+                <div class="report-info-icon">🐶</div>
+                <h2>Tu reporte puede salvar una vida</h2>
+                <p>
+                    Proporciona información clara sobre el animal
+                    y su situación para facilitar la gestión del rescate.
+                </p>
+
+                <div class="info-item">
+                    <span>📍</span>
+                    <p>Describe la situación del animal.</p>
+                </div>
+
+                <div class="info-item">
+                    <span>❤️</span>
+                    <p>Indica el nivel de urgencia del caso.</p>
+                </div>
+
+                <div class="info-item">
+                    <span>🐾</span>
+                    <p>Completa los datos solicitados.</p>
+                </div>
+            </div>
+
+            <div class="panel report-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Formulario de registro</h2>
+                        <p>Completa los siguientes campos.</p>
+                    </div>
+                    <span class="form-icon">📋</span>
+                </div>
+
+                <form action="#" method="post" class="report-form">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre o identificación del animal</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Ej. Perro encontrado en el parque"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="categoria">Categoría del animal</label>
+                        <select id="categoria" name="categoria" required>
+                            <option value="">Selecciona una categoría</option>
+                            <option value="Perro">Perro</option>
+                            <option value="Gato">Gato</option>
+                            <option value="Fauna silvestre">Fauna silvestre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ubicacion">Ubicación del animal</label>
+                        <input
+                            type="text"
+                            id="ubicacion"
+                            name="ubicacion"
+                            placeholder="Indica dónde fue encontrado"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descripcion">Descripción de la situación</label>
+                        <textarea
+                            id="descripcion"
+                            name="descripcion"
+                            rows="4"
+                            placeholder="Describe el estado y las condiciones del animal..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <fieldset class="form-group urgency-group">
+                        <legend>Nivel de urgencia</legend>
+
+                        <label class="urgency-option">
+                            <input type="radio" name="urgencia" value="Alta" required>
+                            <span class="urgency-dot urgency-high"></span>
+                            Alta
+                        </label>
+
+                        <label class="urgency-option">
+                            <input type="radio" name="urgencia" value="Media">
+                            <span class="urgency-dot urgency-medium"></span>
+                            Media
+                        </label>
+
+                        <label class="urgency-option">
+                            <input type="radio" name="urgencia" value="Baja">
+                            <span class="urgency-dot urgency-low"></span>
+                            Baja
+                        </label>
+                    </fieldset>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-primary">
+                            Registrar reporte
+                        </button>
+
+                        <button type="reset" class="btn btn-outline">
+                            Limpiar formulario
+                        </button>
+                    </div>
+
+                    <p class="form-note">
+                        * Los campos marcados como obligatorios deben completarse.
+                    </p>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Sistema de Control de Rescate y Adopción Animal.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
