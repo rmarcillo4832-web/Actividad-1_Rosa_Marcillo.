@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">🐾 Rescate Animal</a>
+
+            <nav class="nav">
+                <a href="index.html">Inicio</a>
+                <a href="Dashboard.html" class="active">Dashboard</a>
+                <a href="Reportar.html">Reportar</a>
+                <a href="Rescates.html">Rescates</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-section">
+
+        <div class="page-heading">
+            <span class="section-tag">Panel de control</span>
+            <h1>Resumen de rescates</h1>
+            <p>
+                Consulta el estado general de los casos de rescate
+                y protección animal registrados en el sistema.
+            </p>
+        </div>
+
+        <section class="stats">
+            <article class="stat-card">
+                <div class="stat-icon">🐾</div>
+                <div>
+                    <p class="stat-label">Total de casos</p>
+                    <h2>3</h2>
+                    <span>Casos registrados</span>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-icon">🚨</div>
+                <div>
+                    <p class="stat-label">Urgencia alta</p>
+                    <h2>1</h2>
+                    <span>Requiere atención</span>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-icon">⏳</div>
+                <div>
+                    <p class="stat-label">En proceso</p>
+                    <h2>1</h2>
+                    <span>Casos en seguimiento</span>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-icon">❤️</div>
+                <div>
+                    <p class="stat-label">Atendidos</p>
+                    <h2>1</h2>
+                    <span>Casos completados</span>
+                </div>
+            </article>
+        </section>
+
+        <section class="panel dashboard-content">
+            <div class="panel-heading">
+                <div>
+                    <h2>Gestión de casos</h2>
+                    <p>Accede a las principales funciones del sistema.</p>
+                </div>
+                <span class="status-badge status-success">Sistema de gestión</span>
+            </div>
+
+            <div class="action-grid">
+                <a href="Reportar.html" class="action-card">
+                    <span class="action-icon">📋</span>
+                    <h3>Registrar un caso</h3>
+                    <p>Ingresa información de un animal que necesita ayuda.</p>
+                    <span class="action-link">Ir a reportar →</span>
+                </a>
+
+                <a href="Rescates.html" class="action-card">
+                    <span class="action-icon">🔎</span>
+                    <h3>Consultar rescates</h3>
+                    <p>Revisa los casos y sus respectivos estados.</p>
+                    <span class="action-link">Ver rescates →</span>
+                </a>
+            </div>
+        </section>
+
+        <div class="dashboard-note">
+            <span>💡</span>
+            <p>
+                Los datos presentados corresponden a registros de ejemplo
+                para demostrar la organización visual del panel.
+            </p>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Sistema de Control de Rescate y Adopción Animal.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
