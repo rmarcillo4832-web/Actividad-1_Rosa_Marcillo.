@@ -1,37 +1,75 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Casos de rescate</title>
+    <link rel="stylesheet" href="../Unidad 3/ACTIVIDAD%20%236/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Casos de rescate animal</h1>
-        <h2>Listado de animales reportados</h2>
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">🐾 Rescate Animal</a>
+
+            <nav class="nav">
+                <a href="index.html">Inicio</a>
+                <a href="Dashboard.html">Dashboard</a>
+                <a href="reportar.html">Reportar</a>
+                <a href="rescates.html" class="active">Rescates</a>
+            </nav>
+        </div>
     </header>
 
-    <nav>
-        <a href="index.html">Inicio</a> |
-        <a href="reportar.html">Reportar un rescate</a> |
-        <a href="rescates.html">Casos de rescate</a>
-    </nav>
+    <main class="container page-section">
 
-    <hr>
+        <section class="page-heading">
+            <span class="section-tag">Control de animales</span>
+            <h1>Casos de rescate animal</h1>
+            <p>Listado de animales reportados que necesitan atención y seguimiento.</p>
+        </section>
 
-    <main>
-        <section>
-            <h2>Registro de rescates</h2>
+        <section class="rescue-summary">
 
-            <article>
-                 <h2>Contenido principal</h2>
-                 
-                <p>
-                    En esta sección se muestran algunos ejemplos
-                    de casos de animales que necesitan ayuda.
-                </p>
+            <article class="summary-card">
+                <span class="summary-icon">🐕</span>
+                <div>
+                    <strong>1</strong>
+                    <span>Perros registrados</span>
+                </div>
+            </article>
 
-                <table >
+            <article class="summary-card">
+                <span class="summary-icon">🐈</span>
+                <div>
+                    <strong>1</strong>
+                    <span>Gatos registrados</span>
+                </div>
+            </article>
+
+            <article class="summary-card">
+                <span class="summary-icon">🕊️</span>
+                <div>
+                    <strong>1</strong>
+                    <span>Animales silvestres</span>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>Registro de rescates</h2>
+                    <p>Listado de casos registrados en el sistema.</p>
+                </div>
+                <span class="form-icon">📋</span>
+            </div>
+
+            <div class="table-responsive">
+                <table class="rescue-table">
                     <caption>Listado de casos de rescate</caption>
 
                     <thead>
@@ -49,36 +87,38 @@
                             <td>001</td>
                             <td>Perro abandonado</td>
                             <td>Perro</td>
-                            <td>Alta</td>
-                            <td>Pendiente</td>
+                            <td><span class="status-badge status-danger">Alta</span></td>
+                            <td><span class="status-badge status-warning">Pendiente</span></td>
                         </tr>
 
                         <tr>
                             <td>002</td>
                             <td>Gato herido</td>
                             <td>Gato</td>
-                            <td>Media</td>
-                            <td>En proceso</td>
+                            <td><span class="status-badge status-warning">Media</span></td>
+                            <td><span class="status-badge status-info">En proceso</span></td>
                         </tr>
 
                         <tr>
                             <td>003</td>
                             <td>Ave silvestre</td>
                             <td>Fauna silvestre</td>
-                            <td>Baja</td>
-                            <td>Atendido</td>
+                            <td><span class="status-badge status-success">Baja</span></td>
+                            <td><span class="status-badge status-success">Atendido</span></td>
                         </tr>
                     </tbody>
                 </table>
-            </article>
-            <h2>Información principal</h2>
+            </div>
+
+            <p class="table-note">
+                La tabla presenta ejemplos de casos de rescate registrados.
+            </p>
 
         </section>
+
     </main>
 
-    <hr>
-
-    <footer>
+    <footer class="footer">
         <p>Control de Rescate y Adopción - 2026</p>
     </footer>
 
